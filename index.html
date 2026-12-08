@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>House location check, Jabodetabek</title>
+<meta name="description" content="Paste an address, coordinates or a Google Maps link and see toll and transit distances, flood records, river and power line setbacks, zoning, schools and road access for that spot in Jabodetabek.">
+<meta name="theme-color" content="#0f3d3e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3 3 14h4v14h7v-8h4v8h7V14h4z' fill='%230f3d3e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="side">
+  <header>
+    <div class="row">
+      <h1>House location check</h1>
+      <button id="about" class="btn small ghost" aria-expanded="false">About</button>
+    </div>
+    <p class="lead">Jabodetabek. Paste an address, coordinates or a Google Maps link, use GPS at the house, or click the map.</p>
+    <div id="about-box" hidden>
+      <p>One point in, one page out: toll gates and stations by road, flood hazard and the BPBD record for the RT, distance to
+        rivers, railways and high voltage lines, DKI zoning (is it jalur hijau?), schools, shops and whether a car can reach the door.</p>
+      <p>Everything runs in your browser. Searches go to public services (OpenStreetMap, OSRM, BNPB, Jakarta Satu, Open-Meteo);
+        nothing is stored except your recent checks and destinations, in this browser only.</p>
+      <p id="built" class="muted"></p>
+    </div>
+  </header>
+  <form id="form" autocomplete="off">
+    <input id="q" type="search" placeholder="Jalan Sadar, Lubang Buaya  ·  -6.2946, 106.9030  ·  Google Maps link" aria-label="Address, coordinates or link">
+    <div class="row">
+      <button class="btn" type="submit">Check</button>
+      <button class="btn ghost" type="button" id="gps">Use my location</button>
+    </div>
+  </form>
+  <div id="cands"></div>
+  <div id="history"></div>
+  <main id="report" aria-live="polite"></main>
+</div>
+<div id="map" aria-label="Map"></div>
+<script src="vendor/leaflet.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
