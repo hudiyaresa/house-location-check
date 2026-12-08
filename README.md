@@ -28,7 +28,7 @@ Buaya") and answers the same questions for that one point, before anyone drives 
 | Section | How |
 |---|---|
 | Zoning | DKI only: the RDTR 2022 sub-zone at the point (R-1, K-3, RTH-8 and so on) and the building rules (KDB, KLB, KDH), asked live from Jakarta Satu. Outside Jakarta it links to GISTARU and BHUMI from ATR/BPN. |
-| Flood and terrain | BNPB InaRISK flood and landslide index, the BPBD DKI flood record of the RT for 2021 to 2024, ground height against the area 300 m and 800 m around it, height above the nearest river, and housing estates that were reported flooded in the news. |
+| Flood and terrain | BNPB InaRISK flood and landslide index (from a bundled copy, replaced by the live value when the service answers), the BPBD DKI flood record of the RT for 2021 to 2024, ground height against the area 300 m and 800 m around it, height above the nearest river, and housing estates that were reported flooded in the news. |
 | Setbacks | Distance to rivers and river banks, lakes and situ, railways, high voltage lines and toll roads, with the setback rules from Permen PUPR 28/2015, UU 23/2007 and Permen ESDM 13/2021 as a guide. |
 | Road access | Nearest car road and footpath from OSRM, plus the street type and width from OpenStreetMap when it is mapped. |
 | Toll access | Road time to the nearest entrance, and to the nearest entrance that leads to Senayan without leaving the toll network. Morning time is free-flow time times 2.4, a factor measured on 12 Google Maps routes at 06:30. |
@@ -43,7 +43,8 @@ The site is plain HTML and JavaScript with Leaflet, served by GitHub Pages. Ther
 
 Data that changes slowly is bundled in `docs/data/`: points and lines from OpenStreetMap, the toll entrances, schools
 and the DKI flood record, cut into 0.05 degree tiles. A check loads the nine tiles around the point (a few hundred
-KB) and measures distances in the browser.
+KB) and measures distances in the browser. The InaRISK flood and landslide indexes are bundled too, as one byte per
+0.001 degree cell (665 KB each), because the live service is often slow or out of reach.
 
 The rest is asked live from public services that allow calls from a web page: Nominatim and Photon for addresses,
 OSRM for car and walking routes, BNPB InaRISK for hazard indexes, Open-Meteo for ground height, Overpass for the
@@ -95,8 +96,9 @@ Python 3.11 with `requests`, `shapely`, `pyarrow` and `duckdb`. The test needs `
 - Zoning is automatic only inside DKI Jakarta. Zone edges follow the plan map, so a pin near an edge can land in the
   neighbouring zone; the map has a zoning layer to see the edges. The Jakarta Satu zoning service goes down from time
   to time, and the page says so when it does.
-- BNPB InaRISK sits behind Cloudflare, which turns away headless browsers, so `uji.py` always reports the hazard as
-  not checked. In a normal browser it answers.
+- BNPB InaRISK sits behind Cloudflare, which turns away headless browsers, so `uji.py` only sees the bundled copy.
+  In a normal browser the live service answers. The copy can be a little off near cell edges, since the 100 m source
+  grid was resampled to 0.001 degree.
 - InaRISK is a national 100 m model of exposure. It does not say whether a given house flooded.
 - Ground height comes from a 90 m surface model. Use it to compare with the surroundings, not as a level.
 - Travel times are free-flow estimates. The Google Maps links give real traffic.
