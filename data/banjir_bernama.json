@@ -1,0 +1,822 @@
+{
+ "perumahan": [
+  {
+   "nama": "Pondok Gede Permai",
+   "pola": "pondok\\s*gede\\s*permai|\\bpgp\\b",
+   "tingkat": "perumahan",
+   "kecamatan": "Jatiasih",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2025",
+   "tinggi_cm": "300",
+   "sumber": [
+    "S21",
+    "S25"
+   ]
+  },
+  {
+   "nama": "Villa Jatirasa",
+   "pola": "vill?a\\s*jati\\s*rasa",
+   "tingkat": "perumahan",
+   "kecamatan": "Jatiasih",
+   "kota": "Kota Bekasi",
+   "kejadian": "2025",
+   "tinggi_cm": "300",
+   "sumber": [
+    "S25"
+   ]
+  },
+  {
+   "nama": "Kemang IFI",
+   "pola": "kemang\\s*ifi",
+   "tingkat": "perumahan",
+   "kecamatan": "Jatiasih",
+   "kota": "Kota Bekasi",
+   "kejadian": "2025",
+   "tinggi_cm": "",
+   "sumber": [
+    "S25K"
+   ]
+  },
+  {
+   "nama": "Bumi Nasio Indah",
+   "pola": "nasio",
+   "tingkat": "perumahan",
+   "kecamatan": "Jatiasih",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2025, 2026",
+   "tinggi_cm": "200",
+   "sumber": [
+    "S21",
+    "S25",
+    "S26A"
+   ]
+  },
+  {
+   "nama": "Komplek Dosen IKIP",
+   "pola": "dosen\\s*ikip",
+   "tingkat": "perumahan",
+   "kecamatan": "Jatiasih",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2025, 2026",
+   "tinggi_cm": "155",
+   "sumber": [
+    "S21",
+    "S25",
+    "S26A",
+    "S26B"
+   ]
+  },
+  {
+   "nama": "Perum Jatiluhur",
+   "pola": "perum(?:ahan)?\\s*jati\\s*luhur",
+   "tingkat": "perumahan",
+   "kecamatan": "Jatiasih",
+   "kota": "Kota Bekasi",
+   "kejadian": "2025",
+   "tinggi_cm": "150",
+   "sumber": [
+    "S25"
+   ]
+  },
+  {
+   "nama": "Graha Indah",
+   "pola": "graha\\s*indah",
+   "tingkat": "perumahan",
+   "kecamatan": "Jatiasih",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2025",
+   "tinggi_cm": "150",
+   "sumber": [
+    "S21",
+    "S25"
+   ]
+  },
+  {
+   "nama": "Cahaya Kemang Permai",
+   "pola": "cahaya\\s*kemang",
+   "tingkat": "perumahan",
+   "kecamatan": "Jatiasih",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "80",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Jatibening Permai",
+   "pola": "jati\\s*bening\\s*permai",
+   "tingkat": "perumahan",
+   "kecamatan": "Pondok Gede",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2025, 2026",
+   "tinggi_cm": "90",
+   "sumber": [
+    "S21",
+    "S25",
+    "S26A",
+    "S26B"
+   ]
+  },
+  {
+   "nama": "Taman Bougenville",
+   "pola": "bougenvil|bugenvil|boegenvil",
+   "tingkat": "perumahan",
+   "kecamatan": "Pondok Gede",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2025",
+   "tinggi_cm": "60",
+   "sumber": [
+    "S21",
+    "S25"
+   ]
+  },
+  {
+   "nama": "Duta Indah",
+   "pola": "duta\\s*indah",
+   "tingkat": "perumahan",
+   "kecamatan": "Pondok Gede",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2025, 2026",
+   "tinggi_cm": "150",
+   "sumber": [
+    "S21",
+    "S25N",
+    "S26A"
+   ]
+  },
+  {
+   "nama": "Sarigaperi",
+   "pola": "sarigaperi",
+   "tingkat": "perumahan",
+   "kecamatan": "Pondok Gede",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "60",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Antilope",
+   "pola": "antilop",
+   "tingkat": "perumahan",
+   "kecamatan": "Pondok Gede",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "100",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Taman Pondok Gede",
+   "pola": "taman\\s*pondok\\s*gede",
+   "tingkat": "perumahan",
+   "kecamatan": "Pondok Gede",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "200",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Pondok Cikunir Indah",
+   "pola": "cikunir\\s*indah",
+   "tingkat": "perumahan",
+   "kecamatan": "Pondok Gede",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "80",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Essence Park",
+   "pola": "essence\\s*park",
+   "tingkat": "perumahan",
+   "kecamatan": "Pondok Gede",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "65",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Komplek Wirana",
+   "pola": "wirana",
+   "tingkat": "perumahan",
+   "kecamatan": "Pondok Gede",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "60",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Kavling Arta Kencana",
+   "pola": "arta\\s*kencana",
+   "tingkat": "perumahan",
+   "kecamatan": "Pondok Gede",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "100",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Jatiwaringin Asri",
+   "pola": "jati\\s*waringin\\s*asri",
+   "tingkat": "perumahan",
+   "kecamatan": "Pondok Gede",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "100",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Bukit Kencana",
+   "pola": "bukit\\s*kencana",
+   "tingkat": "perumahan",
+   "kecamatan": "Pondok Gede",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "90",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Intan Lestari",
+   "pola": "intan\\s*lestari",
+   "tingkat": "perumahan",
+   "kecamatan": "Pondok Gede",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "80",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Griya Asri Taman Mini",
+   "pola": "griya\\s*asri\\s*taman\\s*mini|taman\\s*mini\\s*asri",
+   "tingkat": "perumahan",
+   "kecamatan": "Pondok Gede",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "40",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Prima Lingkar Asri",
+   "pola": "prima\\s*lingkar",
+   "tingkat": "perumahan",
+   "kecamatan": "Pondok Gede",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "100",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Jatibening Estate",
+   "pola": "jati\\s*bening\\s*estate",
+   "tingkat": "perumahan",
+   "kecamatan": "Pondok Gede",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "35",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Pondok Artha",
+   "pola": "pondok\\s*artha",
+   "tingkat": "perumahan",
+   "kecamatan": "Pondok Melati",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "100",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Radiance Villa",
+   "pola": "radiance",
+   "tingkat": "perumahan",
+   "kecamatan": "Jatisampurna",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "20",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Perum Eraska",
+   "pola": "eraska",
+   "tingkat": "perumahan",
+   "kecamatan": "Jatisampurna",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "20",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Wahana Pondok Gede",
+   "pola": "wahana",
+   "tingkat": "perumahan",
+   "kecamatan": "Jatisampurna",
+   "kota": "Kota Bekasi",
+   "kejadian": "2020, 2021",
+   "tinggi_cm": "50",
+   "sumber": [
+    "SW1",
+    "SW2",
+    "SW3"
+   ]
+  },
+  {
+   "nama": "Vila Jaka Setia",
+   "pola": "vill?a\\s*jaka\\s*setia",
+   "tingkat": "perumahan",
+   "kecamatan": "Bekasi Selatan",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "70",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Pondok Timur Mas",
+   "pola": "pondok\\s*timur\\s*mas",
+   "tingkat": "perumahan",
+   "kecamatan": "Bekasi Selatan",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "90",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Pondok Surya Mandala",
+   "pola": "surya\\s*mandala",
+   "tingkat": "perumahan",
+   "kecamatan": "Bekasi Selatan",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "150",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Perum Galaxy",
+   "pola": "galax[yi]",
+   "tingkat": "perumahan",
+   "kecamatan": "Bekasi Selatan",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "40",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Bumi Satria Kencana",
+   "pola": "satria\\s*kencana",
+   "tingkat": "perumahan",
+   "kecamatan": "Bekasi Selatan",
+   "kota": "Kota Bekasi",
+   "kejadian": "2025",
+   "tinggi_cm": "110",
+   "sumber": [
+    "S25"
+   ]
+  },
+  {
+   "nama": "Jaka Kencana",
+   "pola": "jaka\\s*kencana",
+   "tingkat": "perumahan",
+   "kecamatan": "Bekasi Selatan",
+   "kota": "Kota Bekasi",
+   "kejadian": "2025",
+   "tinggi_cm": "300",
+   "sumber": [
+    "S25"
+   ]
+  },
+  {
+   "nama": "Perumahan Depnaker",
+   "pola": "depnaker",
+   "tingkat": "perumahan",
+   "kecamatan": "Bekasi Selatan",
+   "kota": "Kota Bekasi",
+   "kejadian": "2025",
+   "tinggi_cm": "150",
+   "sumber": [
+    "S25"
+   ]
+  },
+  {
+   "nama": "Kemang Pratama",
+   "pola": "kemang\\s*pratama",
+   "tingkat": "perumahan",
+   "kecamatan": "Rawalumbu",
+   "kota": "Kota Bekasi",
+   "kejadian": "2025",
+   "tinggi_cm": "50",
+   "sumber": [
+    "S25"
+   ]
+  },
+  {
+   "nama": "Taman Narogong Indah",
+   "pola": "narogong\\s*indah",
+   "tingkat": "perumahan",
+   "kecamatan": "Rawalumbu",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2025, 2026",
+   "tinggi_cm": "60",
+   "sumber": [
+    "S21",
+    "S25",
+    "S26B"
+   ]
+  },
+  {
+   "nama": "Pondok Hijau Permai (PHP)",
+   "pola": "pondok\\s*hijau\\s*permai|\\bphp\\b",
+   "tingkat": "perumahan",
+   "kecamatan": "Rawalumbu",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2026",
+   "tinggi_cm": "80",
+   "sumber": [
+    "S21",
+    "S26A",
+    "S26B"
+   ]
+  },
+  {
+   "nama": "Bumi Bekasi Baru",
+   "pola": "bumi\\s*bekasi\\s*baru",
+   "tingkat": "perumahan",
+   "kecamatan": "Rawalumbu",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2026",
+   "tinggi_cm": "70",
+   "sumber": [
+    "S21",
+    "S26A",
+    "S26B"
+   ]
+  },
+  {
+   "nama": "Mutiara Gading Timur",
+   "pola": "mutiara\\s*gading\\s*timur",
+   "tingkat": "perumahan",
+   "kecamatan": "Mustikajaya",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "180",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Bekasi Timur Regency (BTR)",
+   "pola": "bekasi\\s*timur\\s*regency|\\bbtr\\b",
+   "tingkat": "perumahan",
+   "kecamatan": "Mustikajaya",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "100",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Griya Mustikasari",
+   "pola": "griya\\s*mustika\\s*sari",
+   "tingkat": "perumahan",
+   "kecamatan": "Mustikajaya",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "30",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Grand Mustikasari",
+   "pola": "grand\\s*mustika\\s*sari",
+   "tingkat": "perumahan",
+   "kecamatan": "Mustikajaya",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "30",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Alamanda",
+   "pola": "alamanda",
+   "tingkat": "perumahan",
+   "kecamatan": "Mustikajaya",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "30",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Mayang Pratama",
+   "pola": "mayang\\s*pratama",
+   "tingkat": "perumahan",
+   "kecamatan": "Mustikajaya",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2026",
+   "tinggi_cm": "",
+   "sumber": [
+    "S21",
+    "S26B"
+   ]
+  },
+  {
+   "nama": "Perumahan Duren Jaya",
+   "pola": "perum(?:ahan)?\\s*duren\\s*jaya",
+   "tingkat": "perumahan",
+   "kecamatan": "Bekasi Timur",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2026",
+   "tinggi_cm": "60",
+   "sumber": [
+    "S21",
+    "S26A"
+   ]
+  },
+  {
+   "nama": "Margahayu Jaya",
+   "pola": "marga\\s*hayu",
+   "tingkat": "perumahan",
+   "kecamatan": "Bekasi Timur",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2026",
+   "tinggi_cm": "70",
+   "sumber": [
+    "S21",
+    "S26A"
+   ]
+  },
+  {
+   "nama": "Taman Villa Kartini",
+   "pola": "vill?a\\s*kartini",
+   "tingkat": "perumahan",
+   "kecamatan": "Bekasi Timur",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "60",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Irigasi Danita",
+   "pola": "danita",
+   "tingkat": "perumahan",
+   "kecamatan": "Bekasi Timur",
+   "kota": "Kota Bekasi",
+   "kejadian": "2026",
+   "tinggi_cm": "60",
+   "sumber": [
+    "S26A"
+   ]
+  },
+  {
+   "nama": "Pondok Cipta",
+   "pola": "pondok\\s*cipta",
+   "tingkat": "perumahan",
+   "kecamatan": "Bekasi Barat",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "50",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Duta Kranji",
+   "pola": "duta\\s*kranji",
+   "tingkat": "perumahan",
+   "kecamatan": "Bekasi Barat",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2026",
+   "tinggi_cm": "90",
+   "sumber": [
+    "S21",
+    "S26A"
+   ]
+  },
+  {
+   "nama": "Puri Bintara",
+   "pola": "puri\\s*bintara",
+   "tingkat": "perumahan",
+   "kecamatan": "Bekasi Barat",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2026",
+   "tinggi_cm": "70",
+   "sumber": [
+    "S21",
+    "S26A"
+   ]
+  },
+  {
+   "nama": "Mas Naga",
+   "pola": "mas\\s*naga",
+   "tingkat": "perumahan",
+   "kecamatan": "Bekasi Barat",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2026",
+   "tinggi_cm": "90",
+   "sumber": [
+    "S21",
+    "S26A"
+   ]
+  },
+  {
+   "nama": "Fajar Indah",
+   "pola": "fajar\\s*indah",
+   "tingkat": "perumahan",
+   "kecamatan": "Bekasi Barat",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021",
+   "tinggi_cm": "60",
+   "sumber": [
+    "S21"
+   ]
+  },
+  {
+   "nama": "Teluk Pucung",
+   "pola": "teluk\\s*pucung",
+   "tingkat": "kelurahan",
+   "kecamatan": "Bekasi Utara",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2025, 2026",
+   "tinggi_cm": "180",
+   "sumber": [
+    "S21",
+    "S25",
+    "S26A"
+   ]
+  },
+  {
+   "nama": "Marga Mulya",
+   "pola": "marga\\s*mulya",
+   "tingkat": "kelurahan",
+   "kecamatan": "Bekasi Utara",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2026",
+   "tinggi_cm": "60",
+   "sumber": [
+    "S21",
+    "S26A"
+   ]
+  },
+  {
+   "nama": "Harapan Jaya",
+   "pola": "harapan\\s*jaya",
+   "tingkat": "kelurahan",
+   "kecamatan": "Bekasi Utara",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2026",
+   "tinggi_cm": "50",
+   "sumber": [
+    "S21",
+    "S26A"
+   ]
+  },
+  {
+   "nama": "Harapan Baru",
+   "pola": "harapan\\s*baru",
+   "tingkat": "kelurahan",
+   "kecamatan": "Bekasi Utara",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2026",
+   "tinggi_cm": "50",
+   "sumber": [
+    "S21",
+    "S26A"
+   ]
+  },
+  {
+   "nama": "Kaliabang Tengah",
+   "pola": "kali\\s*abang\\s*tengah",
+   "tingkat": "kelurahan",
+   "kecamatan": "Bekasi Utara",
+   "kota": "Kota Bekasi",
+   "kejadian": "2026",
+   "tinggi_cm": "50",
+   "sumber": [
+    "S26A",
+    "S26B"
+   ]
+  },
+  {
+   "nama": "Perwira",
+   "pola": "\\bperwira\\b",
+   "tingkat": "kelurahan",
+   "kecamatan": "Bekasi Utara",
+   "kota": "Kota Bekasi",
+   "kejadian": "2021, 2026",
+   "tinggi_cm": "50",
+   "sumber": [
+    "S21",
+    "S26A"
+   ]
+  },
+  {
+   "nama": "Bojong Kulur (Villa Nusa Indah, Vila Mahkota Pesona)",
+   "pola": "bojong\\s*kulur|nusa\\s*indah|mahkota\\s*pesona",
+   "tingkat": "perumahan",
+   "kecamatan": "Gunung Putri",
+   "kota": "Kab. Bogor",
+   "kejadian": "2020, 2025",
+   "tinggi_cm": "300",
+   "sumber": [
+    "SBK"
+   ]
+  }
+ ],
+ "sumber": {
+  "S21": {
+   "tanggal": "2021-02-21",
+   "url": "https://news.detik.com/berita/d-5395964/update-titik-banjir-dan-genangan-di-bekasi-yang-sudah-mulai-surut",
+   "ket": "Daftar titik banjir Kota Bekasi dari BPBD lewat Pemkot Bekasi, dimuat detikNews"
+  },
+  "S25": {
+   "tanggal": "2025-03-04",
+   "url": "https://jabar.antaranews.com/berita/585137/banjir-bekasi-tersebar-di-20-titik-dan-tujuh-kecamatan-berikut-nama-daerahnya",
+   "ket": "20 titik banjir di tujuh kecamatan Kota Bekasi menurut BPBD, dimuat Antara"
+  },
+  "S25K": {
+   "tanggal": "2025-03-04",
+   "url": "https://katadata.co.id/amp/berita/nasional/67c6c50c5f34c/daftar-20-titik-banjir-di-kota-bekasi-di-kecamatan-jatiasih-capai-3-meter/",
+   "ket": "Foto udara luapan sungai merendam Kemang IFI, Katadata"
+  },
+  "S25N": {
+   "tanggal": "2025-11-18",
+   "url": "https://www.metrotvnews.com/read/bD2CMeAZ-perumahan-duta-indah-bekasi-terendam-banjir-1-5-meter",
+   "ket": "Perumahan Duta Indah terendam 1,5 meter, Metro TV"
+  },
+  "S26A": {
+   "tanggal": "2026-01-29",
+   "url": "https://www.metrotvnews.com/read/KRXCQeva-ini-sebaran-28-titik-banjir-di-kota-bekasi",
+   "ket": "28 titik banjir Kota Bekasi menurut BPBD, dimuat Metro TV"
+  },
+  "S26B": {
+   "tanggal": "2026-01-22",
+   "url": "https://www.cnnindonesia.com/nasional/20260123070115-20-1320012/daftar-titik-banjir-di-bekasi",
+   "ket": "Daftar titik banjir Bekasi menurut BPBD, dimuat CNN Indonesia"
+  },
+  "SW1": {
+   "tanggal": "2020-01-01",
+   "url": "https://video.tempo.co/read/18007/pohon-tumbang-tutup-kali-banjir-genangi-perumahan-wahana-bekasi",
+   "ket": "Banjir setinggi lutut di Perumahan Wahana Pondok Gede karena pohon tumbang menutup Kali Cakung, video Tempo"
+  },
+  "SW2": {
+   "tanggal": "2020-02-26",
+   "url": "https://megapolitan.kompas.com/read/2020/02/26/17583631/update-90-titik-di-bekasi-masih-terendam-banjir",
+   "ket": "Longsor di Wahana Pondok Gede Blok N6 saat banjir Bekasi, Kompas"
+  },
+  "SW3": {
+   "tanggal": "2021-02-19",
+   "url": "https://news.detik.com/berita/d-5390530/sejumlah-titik-di-bekasi-banjir-usai-diguyur-hujan",
+   "ket": "Genangan sekitar 30 cm di Wahana Pondok Gede RT 21 RW 007, detikNews"
+  },
+  "SBK": {
+   "tanggal": "2025-03-04",
+   "url": "https://nu.or.id/daerah/vila-nusa-indah-bogor-diterjang-banjir-warga-sebut-lebih-parah-dibanding-2020-Uiydk",
+   "ket": "Banjir Vila Nusa Indah, Bojong Kulur, kesaksian warga sampai 3 meter, NU Online"
+  }
+ }
+}
